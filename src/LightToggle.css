@@ -1,0 +1,63 @@
+/* The main area containing our bulb */
+.light-scene {
+    min-height: 300px;
+    padding: 40px;
+    text-align: center;
+    border-radius: 15px;
+    transition: background-color 0.5s ease;
+}
+
+/* Background when the light is OFF */
+.light-scene.is-off {
+    background-color: #222222;
+    color: white;
+}
+
+/* Background when the light is ON */
+.light-scene.is-on {
+    background-color: #fff4b0;
+    color: #333333;
+}
+
+/* The bulb button */
+.bulb-button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+}
+
+/* Bulb glass when OFF */
+.bulb-glass {
+    fill: #555555;
+    stroke: #aaaaaa;
+    stroke-width: 2;
+    transition: all 0.4s ease;
+}
+
+/* Bulb glass when ON */
+.is-on .bulb-glass {
+    fill: #ffeb3b;
+    stroke: #ff9800;
+    filter: drop-shadow(0 0 15px #ffeb3b);
+}
+
+/* Filament */
+.bulb-filament {
+    stroke: #222222;
+}
+
+/* Bulb base */
+.bulb-base {
+    fill: #888888;
+}
+
+/* Status text */
+.light-status {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.light-hint {
+    font-size: 16px;
+}

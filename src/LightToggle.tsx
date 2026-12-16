@@ -4,7 +4,8 @@ import SwitchColour from "./switch_colour";
 
 
 function LightToggle(){
-    const [isOn, setIson] = usestate<Boolean>(false)
+
+    const [isOn, setIson] = useState<boolean>(false)
 
     // Toggle lights ON/OFF
     const toggleLight = () => setIson((prev) =>!prev);
@@ -15,7 +16,8 @@ function LightToggle(){
 
     
     return(
-        <div className={`light-scene ${isOn ? "is-on" : "is-off"}`}>
+        //ternary operator
+        <div className={`light-scene ${isOn ? "is-on" : "is-off"}`}> 
             <SwitchColour isOn = {isOn} toggleLight = {toggleLight}/>
             <p className="light-status">
                 {isOn ? "The Light is on":"The Light is off"}

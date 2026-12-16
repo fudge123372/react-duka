@@ -5,7 +5,7 @@ function App() {
   return(
     <>
       <Message/>
-      <p>{Greet}</p>
+      <p>{Greet()}</p> 
       <LightToggle/>
     </>
   );
